@@ -75,7 +75,7 @@ export default function LandingPage() {
         },
       ]}
       enableKpiAnimation={false}
-      imageSrc="http://img.b2bpic.net/free-photo/top-view-composition-delicious-poke-bowl_23-2148873849.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/top-view-composition-delicious-poke-bowl_23-2148873849.jpg?_wi=1"
       imageAlt="Gourmet sushi platter elegant setting"
       mediaAnimation="slide-up"
       avatars={[
@@ -172,7 +172,7 @@ export default function LandingPage() {
           description: "Our experienced chefs combine traditional techniques with modern flair to create culinary art.",
           bentoComponent: "reveal-icon",
           icon: Award,
-          imageSrc: "http://img.b2bpic.net/free-photo/top-view-composition-delicious-poke-bowl_23-2148873849.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/top-view-composition-delicious-poke-bowl_23-2148873849.jpg?_wi=2",
           imageAlt: "fresh sushi ingredients colorful variety",
         },
         {
