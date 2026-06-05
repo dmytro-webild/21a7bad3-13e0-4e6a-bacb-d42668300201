@@ -11,7 +11,7 @@ import NavbarStyleFullscreen from '@/components/navbar/NavbarStyleFullscreen/Nav
 import ProductCardFour from '@/components/sections/product/ProductCardFour';
 import SocialProofOne from '@/components/sections/socialProof/SocialProofOne';
 import TestimonialCardFive from '@/components/sections/testimonial/TestimonialCardFive';
-import { Award, BookOpen, Facebook, Globe, Heart, Instagram, MapPin, RiceBowl, Soup, Sparkles, Sushi } from "lucide-react";
+import { Award, BookOpen, Facebook, Globe, Heart, Instagram, MapPin, Soup, Sparkles, Fish, Bowl } from "lucide-react";
 
 export default function LandingPage() {
   return (
@@ -127,10 +127,10 @@ export default function LandingPage() {
         {
           title: "Diverse & Authentic Menu",          description: "From classic sushi to innovative hot dishes, our menu offers a wide array of Japanese delights.",          bentoComponent: "3d-stack-cards",          items: [
             {
-              icon: Sushi,
+              icon: Fish,
               title: "Sushi & Sashimi",              subtitle: "Traditional Delights",              detail: "Fresh fish and expertly prepared rice."},
             {
-              icon: RiceBowl,
+              icon: Bowl,
               title: "Maki Rolls",              subtitle: "Creative Combinations",              detail: "Classic and signature rolls for every taste."},
             {
               icon: Soup,
